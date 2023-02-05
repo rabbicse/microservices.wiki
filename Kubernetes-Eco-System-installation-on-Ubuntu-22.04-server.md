@@ -1,8 +1,6 @@
 # Kubernetes setup with kubeadm
 
-## master setup
-
-### Step 1
+## Disable Swap Space
 swapoff of linux system by the following command:
 ```
 sudo swapoff -a
