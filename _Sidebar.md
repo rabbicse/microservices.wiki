@@ -1,1 +1,1 @@
-Disable swap off
+[Disable Swap Off](https://github.com/rabbicse/microservices/wiki/Kubernetes-Eco-System-installation-on-Ubuntu-22.04-server)Disable swap off
