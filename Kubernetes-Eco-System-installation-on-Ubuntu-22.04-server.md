@@ -1,7 +1,7 @@
 # Kubernetes setup with kubeadm
 
 ## Disable Swap Space
-swapoff of linux system by the following command:
+Disable swap space of linux server by the following command:
 ```
 sudo swapoff -a
 ```
@@ -53,7 +53,7 @@ So the final output should lokk like the following snippet.
 
 ```
 
-Write the following command:
+Check if swap has been disabled by running the free command:
 ```
 free -h
 ```
@@ -66,7 +66,7 @@ Mem:           3.8Gi       345Mi       2.9Gi       1.0Mi       537Mi       3.2Gi
 Swap:             0B          0B          0B
 ```
 
-Write the following commands to confirm:
+To check if the settings are correct, write the following commands:
 ```
 sudo mount -a
 free -h
@@ -104,7 +104,6 @@ Reload sysctl
 ```
 sudo sysctl --system
 ```
-
 
 ### Step 3
 Install curl apt-transport-https and ca-certificates with the following command
