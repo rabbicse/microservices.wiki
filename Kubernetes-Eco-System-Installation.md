@@ -1,1 +1,0 @@
-# Kubernetes ECO System Installation
