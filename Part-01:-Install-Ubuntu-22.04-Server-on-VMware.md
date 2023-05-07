@@ -33,7 +33,8 @@ The following screenshot shows the hardware configuration. We can change it base
 Click next.
 
 ## Install and Configure Ubuntu
-### Configure language as following screenshot below:
+### Configure language
+Configure language as following screenshot below:
 
 [[https://github.com/rabbicse/microservices/blob/master/screenshots/ubuntu-server-install08.png]]
 
@@ -92,4 +93,42 @@ As I've chosen ```Ubuntu Server``` instead of minimized version, it'll ask if yo
 
 [[https://github.com/rabbicse/microservices/blob/master/screenshots/ubuntu-server-install21.png]]
 
+### Final preparation
+Now you show show the screen live the following screenshot. For now we don't need to install those extra packages. We can install them later. So select done and press Enter.
 
+[[https://github.com/rabbicse/microservices/blob/master/screenshots/ubuntu-server-install26.png]]
+
+## Installation
+Now install will start. You should show the following screenshot.
+
+[[https://github.com/rabbicse/microservices/blob/master/screenshots/ubuntu-server-install28.png]]
+
+After completion of installation you should show the screen like the following screenshot.
+
+[[https://github.com/rabbicse/microservices/blob/master/screenshots/ubuntu-server-install30.png]]
+
+Select ```Reboot now``` and press Enter.
+
+Finally you should show the screen like the following screenshot. Press Enter.
+
+[[https://github.com/rabbicse/microservices/blob/master/screenshots/ubuntu-server-install31.png]]
+
+Installation completed successfully. 
+
+## Check Installation
+Now login to OS via VMWARE player. You should show the screen like the following screenshot.
+
+[[https://github.com/rabbicse/microservices/blob/master/screenshots/ubuntu-server-install33.png]]
+
+From terminal write username then press Enter. Then write password and press Enter. You should show the screen like the following screenshot.
+
+[[https://github.com/rabbicse/microservices/blob/master/screenshots/ubuntu-server-install33.png]]
+
+After successful login please enter the following command to check if it can update packages from ubuntu archives.
+```sudo apt-get update```
+
+You should show the screen like the following screenshot.
+
+[[https://github.com/rabbicse/microservices/blob/master/screenshots/ubuntu-server-install34.png]]
+
+Done!!! 
