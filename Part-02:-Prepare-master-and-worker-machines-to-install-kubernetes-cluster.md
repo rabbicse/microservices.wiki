@@ -1,0 +1,1 @@
+Part 02: Prepare master and worker machines to install kubernetes cluster
