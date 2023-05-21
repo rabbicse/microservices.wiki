@@ -7,8 +7,8 @@ In your Master / Worker nodes.
 
 The following are minimum hardware requirements recommendation.
 
-* Memory: 2 GiB or more of RAM per machine
-* CPUs: At least 2 CPUs on the control plane machine.
+* **Memory:** 2 GiB or more of RAM per machine
+* **CPUs:** At least 2 CPUs on the control plane machine.
 * Internet connectivity for pulling containers required (Private registry can also be used)
 * Full network connectivity between machines in the cluster - This is private or public
 
