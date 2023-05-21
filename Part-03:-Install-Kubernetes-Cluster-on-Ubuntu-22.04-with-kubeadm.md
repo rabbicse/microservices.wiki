@@ -1,0 +1,1 @@
+Install Kubernetes Cluster on Ubuntu 22.04 with kubeadm
