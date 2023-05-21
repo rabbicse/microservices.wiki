@@ -14,3 +14,11 @@ The following are minimum hardware requirements recommendation.
 
 ## Labs Setup
 The Labs used in this guide has three servers - One Master Node and two Worker nodes where containerized workloads will run. Additional nodes can be added to suit your desired environment load requirements. For HA, three control plane nodes are required with control plane API endpoint.
+
+Nodes will be used in my lab setup was as follows.
+
+| Server Role | Host Name | Configuration | IP Address |
+| :--- | :----: | :---: | :---: |
+| Master | master | 4GB Ram, 2vcpus | 192.168.0.116 |
+| Worker | node1 | 4GB Ram, 2vcpus | 192.168.0.117 |
+| Worker | node1 | 4GB Ram, 2vcpus | 192.168.0.118 |
